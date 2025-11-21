@@ -1,0 +1,18 @@
+{
+  "name": "college-resource-hub",
+  "version": "1.0.0",
+  "description": "Full-stack MERN application for college resource sharing",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["mern", "college", "resources", "education"],
+  "author": "College Resource Hub Team",
+  "license": "MIT"
+}
